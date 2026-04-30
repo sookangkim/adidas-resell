@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "prdtNo": "1010120663",
+      "sellerProductId": 16181934851,
+      "status": "성공"
+    },
+    {
+      "prdtNo": "1010120650",
+      "sellerProductId": 16181934954,
+      "status": "성공"
+    },
+    {
+      "prdtNo": "1010113395",
+      "sellerProductId": 16181935058,
+      "status": "성공"
+    },
+    {
+      "prdtNo": "1010125354",
+      "sellerProductId": 16181935149,
+      "status": "성공"
+    }
+  ],
+  "timestamp": "2026-04-30T18:51:03.115873"
+}

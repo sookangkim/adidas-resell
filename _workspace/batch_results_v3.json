@@ -1,0 +1,31 @@
+[
+  {
+    "sellerProductId": 16151266382,
+    "title": "아디다스 핑크 발이 편한 남성 운동화",
+    "price": 63700,
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010113985"
+  },
+  {
+    "sellerProductId": 16151266468,
+    "title": "아디다스 레드 발이 편한 남성 운동화",
+    "price": 115700,
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010119739"
+  },
+  {
+    "sellerProductId": 16151266545,
+    "title": "아디다스 블랙 발이 편한 남성 운동화",
+    "price": 76700,
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010096465"
+  },
+  {
+    "prdtNo": "1010107587",
+    "title": "아디다스 블랙 발이 편한 여성 운동화",
+    "error": "['1 번 옵션 의 고시정보' 다시 확인해 주세요, '1 번 옵션 의 1 번 고시정보 의 카테고리명'에 '구두/신발' 입력할 수 없습니다, '1 번 옵션 의 1 번 고시정보 의 카테고리상세명'에 '제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)' 입력할 수"
+  },
+  {
+    "sellerProductId": 16151266739,
+    "title": "아디다스 블랙 발이 편한 남성 러닝화",
+    "price": 76700,
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010116897"
+  }
+]

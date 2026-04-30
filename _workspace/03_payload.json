@@ -1,0 +1,142 @@
+{
+  "displayCategoryCode": 67983,
+  "sellerProductName": "아디다스 블랙 발이 편한 남성 운동화",
+  "vendorId": "A01453465",
+  "saleStartedAt": "2026-04-13T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "아디다스 블랙 발이 편한 남성 운동화",
+  "brand": "아디다스",
+  "generalProductName": "아디다스 블랙 발이 편한 남성 운동화",
+  "productGroup": "운동화",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "HYUNDAI",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 5000,
+  "remoteAreaDeliverable": "N",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002287778",
+  "returnChargeName": "채지원",
+  "companyContactNumber": "010-2395-2029",
+  "returnZipCode": "12152",
+  "returnAddress": "경기도 남양주시 호평로 118",
+  "returnAddressDetail": "2203동 601호",
+  "returnCharge": 5000,
+  "outboundShippingPlaceCode": "23135375",
+  "vendorUserId": "cbjilike",
+  "requested": true,
+  "items": [
+    {
+      "itemName": "아디다스 블랙 발이 편한 남성 운동화 250",
+      "originalPrice": 102700,
+      "salePrice": 102700,
+      "maximumBuyCount": 999,
+      "maximumBuyForPerson": 0,
+      "outboundShippingTimeDay": 1,
+      "maximumBuyForPersonPeriod": 1,
+      "unitCount": 1,
+      "adultOnly": "EVERYONE",
+      "taxType": "TAX",
+      "parallelImported": "NOT_PARALLEL_IMPORTED",
+      "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+      "pccNeeded": false,
+      "externalVendorSku": "1010122770",
+      "barcode": "",
+      "modelNo": "KH8658",
+      "extraProperties": {},
+      "certifications": [
+        {
+          "certificationType": "NOT_REQUIRED",
+          "certificationCode": ""
+        }
+      ],
+      "searchTags": [
+        "아디다스",
+        "남성운동화",
+        "블랙운동화",
+        "편한운동화"
+      ],
+      "images": [
+        {
+          "imageOrder": 0,
+          "imageType": "REPRESENTATION",
+          "vendorPath": "https://image.a-rt.com/art/product/2026/02/25127_1771482682889.jpg"
+        },
+        {
+          "imageOrder": 1,
+          "imageType": "DETAIL",
+          "vendorPath": "https://image.a-rt.com/art/product/2026/02/25127_1771482682889.jpg"
+        }
+      ],
+      "notices": [
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+          "content": "상세페이지 참조"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "색상",
+          "content": "블랙"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "치수",
+          "content": "250"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "제조자(수입자)",
+          "content": "아디다스"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "제조국",
+          "content": "상세페이지 참조"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "취급시 주의사항",
+          "content": "상세페이지 참조"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "품질보증기준",
+          "content": "공정거래위원회 고시 소비자분쟁해결기준에 의거 보상"
+        },
+        {
+          "noticeCategoryName": "구두/신발",
+          "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+          "content": "채지원 / 010-0000-0000"
+        }
+      ],
+      "attributes": [
+        {
+          "attributeTypeName": "색상",
+          "attributeValueName": "블랙"
+        },
+        {
+          "attributeTypeName": "신발사이즈",
+          "attributeValueName": "250"
+        }
+      ],
+      "contents": [
+        {
+          "contentsType": "IMAGE",
+          "contentDetails": [
+            {
+              "content": "https://image.a-rt.com/art/product/2026/02/25127_1771482682889.jpg",
+              "detailType": "IMAGE"
+            }
+          ]
+        }
+      ],
+      "offerCondition": "NEW",
+      "offerDescription": ""
+    }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "아디다스"
+}

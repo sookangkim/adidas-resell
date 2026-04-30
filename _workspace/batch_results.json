@@ -1,0 +1,72 @@
+[
+  {
+    "prdtNo": "1010121890",
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010121890",
+    "color_code": "UNKNOWN",
+    "color": "블랙",
+    "price": 59000,
+    "image_url": "https://image.a-rt.com/art/product/2026/01/58811_1768352030334.jpg",
+    "gender": "남성",
+    "coupang_price": 76700,
+    "title": "아디다스 블랙 발이 편한 남성 운동화",
+    "style_code": "",
+    "sellerProductId": 16151228629,
+    "status": "심사중"
+  },
+  {
+    "prdtNo": "1010121891",
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010121891",
+    "color_code": "UNKNOWN",
+    "color": "블랙",
+    "price": 59000,
+    "image_url": "https://image.a-rt.com/art/product/2026/01/01673_1768352097688.jpg",
+    "gender": "남성",
+    "coupang_price": 76700,
+    "title": "아디다스 블랙 발이 편한 남성 운동화",
+    "style_code": "",
+    "sellerProductId": 16151228719,
+    "status": "심사중"
+  },
+  {
+    "prdtNo": "1010122771",
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010122771",
+    "color_code": "UNKNOWN",
+    "color": "블랙",
+    "price": 79000,
+    "image_url": "https://image.a-rt.com/art/product/2026/02/75243_1771482416603.jpg",
+    "gender": "남성",
+    "coupang_price": 102700,
+    "title": "아디다스 블랙 발이 편한 남성 운동화",
+    "style_code": "",
+    "sellerProductId": 16151228851,
+    "status": "심사중"
+  },
+  {
+    "prdtNo": "1010121903",
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010121903",
+    "color_code": "UNKNOWN",
+    "color": "블랙",
+    "price": 69000,
+    "image_url": "https://image.a-rt.com/art/product/2026/01/62210_1767918400307.jpg",
+    "gender": "남성",
+    "coupang_price": 89700,
+    "title": "아디다스 블랙 발이 편한 남성 운동화",
+    "style_code": "",
+    "sellerProductId": 16151228968,
+    "status": "심사중"
+  },
+  {
+    "prdtNo": "1010125587",
+    "abc_url": "https://abcmart.a-rt.com/product?prdtNo=1010125587",
+    "color_code": "UNKNOWN",
+    "color": "블랙",
+    "price": 59000,
+    "image_url": "https://image.a-rt.com/art/product/2026/03/52388_1773654745564.jpg",
+    "gender": "남성",
+    "coupang_price": 76700,
+    "title": "아디다스 블랙 발이 편한 남성 운동화",
+    "style_code": "",
+    "sellerProductId": 16151229091,
+    "status": "심사중"
+  }
+]
